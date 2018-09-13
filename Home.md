@@ -1,15 +1,18 @@
 # QC MR fBIRN Module
-## Abstract
+
+## Summary
 This module analyses MR images water sphere phantom. Apart from the fBIRN analysis, the module also analyses uniformity of B0 and B1, SNR, and the uniformity of the receive field. The results of the QC are strongly dependent on the acquisition protocol used.
 
 ## Status
 Validating. Uniformity of receive field is not yest activated.
 
 ## Dependencies
-### system
+### Packages (apt/yum)
+
 None
 
-### pip
+### Packages (pip)
+
 * numpy
 * pydicom
 * scipy
